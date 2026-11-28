@@ -1,0 +1,5 @@
+.env
+*.key
+api_key.txt
+__pycache__/
+.ipynb_checkpoints/
